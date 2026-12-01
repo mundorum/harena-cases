@@ -47,3 +47,8 @@
 * ![Luísa preocupada](luisa_preocupada.svg)
 * ![Luísa preocupada falando](luisa_preocupada_falando.svg)
 * ![Francisco e Luísa](Francisco_e_Luísa.png)
+* ![Francisco Normal](francisco_normal.svg)
+* ![Francisco Falando](francisco_falando.svg)
+* ![Francisco Irritado](francisco_irritado.svg)
+* ![Francisco de Costas](francisco_de_costas.svg)
+* ![Francisco e Luísa SVG](francisco_e_luisa.png)
